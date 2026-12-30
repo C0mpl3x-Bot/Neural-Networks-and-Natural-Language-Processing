@@ -1,0 +1,12 @@
+# Downloaded translation, ABSA and humour datasets
+/data/
+/NMT_data/
+/data.30.vi
+/data.30.en
+/train.xml
+/val.xml
+/test.xml
+/hahackathon data/
+/hahackathon_data/
+/results/
+/checkpoints/

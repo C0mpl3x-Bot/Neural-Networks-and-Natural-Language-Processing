@@ -1,0 +1,31 @@
+# Python and notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+
+# Local system/editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Local credentials/configuration
+.env
+.env.*
+!.env.example
+*.log
+
+# Downloads, generated model weights and local caches
+*.zip
+*.pkl
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.gguf
+/.cache/
+**/__MACOSX/

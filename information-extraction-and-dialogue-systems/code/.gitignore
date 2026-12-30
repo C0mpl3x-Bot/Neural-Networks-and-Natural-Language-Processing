@@ -1,0 +1,21 @@
+# Downloaded datasets, embeddings and local model binary
+/data/
+/CA_data/
+/Coref_data/
+/DA_data/
+/NER_data/
+/swda/
+/movie_lines.txt
+/movie_conversations.txt
+/glove.6B.50d.txt
+/glove.6B.100d.txt.ner.filtered
+/word_embeddings.filtered.txt
+/train.conll03.json
+/dev.conll03.json
+/test.conll03.json
+/train.jsonl
+/dev.jsonl
+/test.jsonl
+/llama-2-13b-chat.ggmlv3.q5_1.bin
+/results/
+/checkpoints/
